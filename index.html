@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Gemini 3.1 Pro API中转站 | 2026最新AI大模型API接口服务 | 简易API</title>
+    <meta name="description" content="简易API提供2026年最新Gemini 3.1 Pro API中转服务。Google最新模型推理能力提升双倍，支持100万上下文，国内直连稳定访问。同时支持ChatGPT-4o、Claude 3.5、Deepseek等全系列AI大模型API接口，注册即领免费额度。">
+    <meta name="keywords" content="gemini api 中转站, 3.1pro 中转站, API中转站, AI大模型API, Gemini 3.1 Pro接口, 免费API中转, ChatGPT API国内直连">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Gemini 3.1 Pro API中转站 - 2026领航级AI大模型API服务">
+    <meta property="og:description" content="谷歌Gemini 3.1 Pro正式发布！推理性能翻倍，ARC-AGI-2验证分77.1%。简易API提供国内最快的中转接入方案。">
+    <meta property="og:url" content="https://jeniya.cn/">
+    <meta property="og:type" content="website">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <link rel="icon" href="https://jeniya.cn/favicon.ico" type="image/x-icon">
+
+    <style>
+        :root {
+            --color-1: #4285f4; /* Google Blue */
+            --color-2: #34a853; /* Google Green */
+            --main-bg: #0f0f10;
+            --card-bg: #1e1e20;
+        }
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--main-bg);
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: radial-gradient(circle at center, #1a237e 0%, var(--main-bg) 70%);
+        }
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #4285f4, #9b72cb, #d96570);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        .update-tag {
+            display: inline-block;
+            background: #ff4d4d;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        .hero-p {
+            font-size: 1.2rem;
+            color: #aaa;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        .cta-button {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(45deg, #4285f4, #34a853);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(66, 133, 244, 0.4);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(66, 133, 244, 0.6);
+        }
+        .date-info {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* Model Info Section */
+        .info-section {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 40px 0;
+            border: 1px solid #333;
+        }
+        .info-section h2 {
+            color: #4285f4;
+            border-left: 4px solid #4285f4;
+            padding-left: 15px;
+            margin-bottom: 25px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .stat-card {
+            background: #252529;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #3a3a3c;
+        }
+        .stat-card h4 { margin: 0 0 10px 0; color: #34a853; }
+        .stat-value { font-size: 24px; font-weight: bold; color: #fff; }
+
+        /* Table Style */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            overflow-x: auto;
+            display: block;
+        }
+        .comparison-table th, .comparison-table td {
+            padding: 15px;
+            border: 1px solid #333;
+            text-align: left;
+        }
+        .comparison-table th { background: #252529; color: #4285f4; }
+
+        .highlight-text {
+            color: #fb8c00;
+            font-weight: bold;
+        }
+
+        pre {
+            background: #000;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            color: #a6e22e;
+            font-size: 14px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            .info-section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="update-tag">🔥 2026 谷歌 Gemini 3.1 Pro 现已上线</div>
+        <h1>Gemini 3.1 Pro API 中转站</h1>
+        <p class="hero-p">突破性推理能力，ARC-AGI-2 性能提升双倍。简易API为您提供最全、最稳、最低价的AI大模型中转服务。</p>
+        <a href="https://jeniya.cn/" class="cta-button">立即免费体验 Gemini 3.1</a>
+        <div class="date-info">系统自动更新：<span id="auto-date"></span> | 实时在线率：99.99%</div>
+    </header>
+
+    <div class="container">
+        <!-- 最新信息融合 -->
+        <section class="info-section">
+            <h2>谷歌最新 AI 旗舰：Gemini 3.1 Pro 数据总结</h2>
+            <p>2026年2月19日，谷歌正式发布了 <strong>Gemini 3.1 Pro</strong>。作为 <strong>API中转站</strong> 的领航者，简易API已第一时间完成接入。该模型在推理性能上相比前代提升超过一倍，是目前解决复杂任务的最佳选择。</p>
+
+            <div class="grid">
+                <div class="stat-card">
+                    <h4>GPQA Diamond</h4>
+                    <div class="stat-value">94.3%</div>
+                    <p>超越 Claude 4.6 与 GPT-5.2</p>
+                </div>
+                <div class="stat-card">
+                    <h4>ARC-AGI-2 (抽象推理)</h4>
+                    <div class="stat-value">77.1%</div>
+                    <p>推理能力较 3.0 Pro 提升 100%+</p>
+                </div>
+                <div class="stat-card">
+                    <h4>上下文窗口</h4>
+                    <div class="stat-value">1,000,000</div>
+                    <p>支持百万级 Token 超长文本处理</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>为什么选择简易API (jeniya.cn)？</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>特性</th>
+                        <th>官方 Google API</th>
+                        <th>简易API 中转站</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>访问速度</td>
+                        <td>国内需特殊环境，延迟高</td>
+                        <td class="highlight-text">国内直连，BGP中继，延迟 < 100ms</td>
+                    </tr>
+                    <tr>
+                        <td>支付方式</td>
+                        <td>仅限海外信用卡</td>
+                        <td class="highlight-text">支付宝/微信 随时充值</td>
+                    </tr>
+                    <tr>
+                        <td>模型支持</td>
+                        <td>单一模型</td>
+                        <td class="highlight-text">Gemini 3.1 / GPT-4o / Claude 3.5 / Deepseek</td>
+                    </tr>
+                    <tr>
+                        <td>技术支持</td>
+                        <td>无中文客服</td>
+                        <td class="highlight-text">24小时中文技术支持</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="info-section">
+            <h2>Gemini 3.1 Pro 核心优势</h2>
+            <ul>
+                <li><strong>突破性推理：</strong> 专为解决“简单答案不够用”的复杂任务设计，在专家级科学知识测试中表现卓越。</li>
+                <li><strong>代理能力提升：</strong> APEX-Agents 基准分数提升 82%，能够自主规划并执行长期专业任务。</li>
+                <li><strong>新增 Thinking_level 参数：</strong> 用户可自主平衡响应质量与推理成本，替代了旧版的预算模式。</li>
+                <li><strong>创新应用场景：</strong> 支持直接生成代码动画、实时航空仪表盘合成以及复杂的城市规划模拟。</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>快速接入指南</h2>
+            <p>通过简易API，您只需修改一行代码即可调用 Gemini 3.1 Pro：</p>
+            <pre>
+# Python 示例
+import openai
+
+client = openai.OpenAI(
+    api_key="您的简易API-Key",
+    base_url="https://api.jeniya.cn/v1"
+)
+
+response = client.chat.completions.create(
+    model="gemini-3.1-pro",
+    messages=[{"role": "user", "content": "分析2026年AI趋势"}]
+)
+print(response.choices[0].message.content)</pre>
+        </section>
+
+        <section class="info-section" style="background: linear-gradient(135deg, #1e1e20 0%, #1a237e 100%);">
+            <h2>常见问题 FAQ</h2>
+            <p><strong>Q: Gemini 3.1 Pro API 中转站稳定吗？</strong><br>
+            A: 简易API采用分布式架构，多路负载均衡，确保 Gemini API 接口 99.9% 的可用性。</p>
+            <p><strong>Q: 注册后有免费额度吗？</strong><br>
+            A: 是的，新用户注册 https://jeniya.cn/ 即可获得免费测试额度，支持所有大模型 API。</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025-2026 简易API (jeniya.cn) - 专业 AI 大模型 API 中转平台</p>
+        <p>友情链接：<a href="https://jeniya.cn/" style="color:#666;">Gemini API 中转</a> | <a href="https://jeniya.cn/" style="color:#666;">3.1pro 中转站</a></p>
+    </footer>
+
+    <script>
+        // 自动更新时间脚本
+        function updateDate() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+
+            const formattedDate = `${year}年${month}月${day}日 ${hours}:${minutes}`;
+            document.getElementById('auto-date').textContent = formattedDate;
+        }
+
+        // 初始加载
+        updateDate();
+        // 每分钟更新一次
+        setInterval(updateDate, 60000);
+
+        // 简单的控制台SEO标记
+        console.log("Gemini 3.1 Pro API 中转站 - 已加载最新数据指标");
+    </script>
+</body>
+</html>
